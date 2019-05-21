@@ -1,5 +1,5 @@
-# Installation
-A simple guide to step up new projects with Canvas Mobile by Mctekk.
+
+A simple guideline to step up new projects with Canvas Mobile by Mctekk.
 
 ## Must Have
 * `local.properties`: the sdk path to compile to android.

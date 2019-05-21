@@ -4,6 +4,7 @@ A simple guideline to step up new projects with Canvas Mobile by Mctekk.
 ## Must Have
 * `local.properties`: the sdk path to compile to android.
 * Protocolo security to release apps in Android
+* Create `.env` to handle vulnerability information
 
 ## Steps
 1. Clone the repository `git@github.com:Gewaer/mobile-canvas.git` (using SSH)

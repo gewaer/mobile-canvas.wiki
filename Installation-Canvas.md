@@ -5,6 +5,7 @@ A simple guideline to step up new projects with Canvas Mobile by Mctekk.
 * `local.properties`: the sdk path to compile to android.
 * Protocolo security to release apps in Android
 * Create `.env` to handle vulnerability information
+* Enable upload key for android release.
 
 ## Steps
 1. Clone the repository `git@github.com:Gewaer/mobile-canvas.git` (using SSH)
@@ -26,3 +27,4 @@ A simple guideline to step up new projects with Canvas Mobile by Mctekk.
 * [Firebase docs](https://rnfirebase.io/docs/v5.x.x/installation/initial-setup)
 * [Cocoapods docs](https://guides.cocoapods.org/using/getting-started.html)
 * [Sentry docs](https://docs.sentry.io/clients/react-native/)
+* [Publishing to Google Play Store](https://facebook.github.io/react-native/docs/signed-apk-android.html)
